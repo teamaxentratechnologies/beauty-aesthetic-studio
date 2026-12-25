@@ -1,0 +1,6 @@
+{
+  "name": "BEAUTY Aesthetic Studio",
+  "description": "A luxury editorial aesthetic and beauty studio experience featuring bespoke skin rituals, serene interiors, cinematic scroll choreography, and private consultation booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
